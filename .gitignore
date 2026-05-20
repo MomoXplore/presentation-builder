@@ -1,0 +1,16 @@
+# Generated output — decks and design guidelines are produced per run
+presentation.html
+design-guideline.md
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Temp
+/tmp/
+*.tmp
+ref.html
